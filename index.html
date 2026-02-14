@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Kinoshka</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body>
+
+    <header class="header">
+        <h1><span><i href="">M</i></span>OVIES!</h1>
+        <div class="swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="2gHPCEiB.webp" alt=""></div>
+                <div class="swiper-slide"><img
+                        src="1697791463_1619602660_3-phonoteka_org-p-kinematograf-fon-3-700x433.jpg" alt=""></div>
+                <div class="swiper-slide"><img src="istockphoto-1478374885-612x612.jpg" alt=""></div>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-scrollbar"></div>
+        </div>
+        <div class="controls">
+            <input type="text" class="search" placeholder="Enter your movie name">
+
+            <select class="sort">
+                <option value="rating">Sort by rating</option>
+                <option value="year">Sort by year</option>
+                <option value="az">Sort A–Z</option>
+            </select>
+
+            <select class="genre">
+                <option value="drama">Drama</option>
+                <option value="comedy">Comedy</option>
+                <option value="action">Action</option>
+                <option value="horror">Horror</option>
+                <option value="western">Western</option>
+                <option value="romance">Romance</option>
+                <option value="thriller">Thriller</option>
+                <option value="fantasy">Fantasy</option>
+            </select>
+
+            <button class="search-btn">Search</button>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="cards"></div>
+    </main>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script type="module" src="movies.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
